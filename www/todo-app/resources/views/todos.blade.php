@@ -1,5 +1,3 @@
-/* Just copy the design in my previous work lol */
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +10,8 @@
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
     <style>
-        /* ── VARIABLES (same as ALD1) ── */
+        /* ── VARIABLES ── */
+        /* Just copy the design in my previous work lol */
         :root {
             --neon-red: #ff003c;
             --dark-red: #8a0020;
